@@ -7,7 +7,7 @@ import pymel.core as pmc
 PACKAGE_NAME = "coconodz"
 VAR_NAME = "{0}_STARTUP".format(PACKAGE_NAME.upper())
 
-_LOG = logging.getLogger("Coconodz.Startup")
+_LOG = logging.getLogger("Coconodz.startup.Maya")
 
 # adding python paths
 if VAR_NAME in os.environ:
@@ -18,7 +18,7 @@ if VAR_NAME in os.environ:
 
 from etc.maya.ae.hooks import AEHook
 
-_LOG.info("Launching Startup Script")
+_LOG.info("Launching startup Script")
 
 
 def add_template_custom_content(nodeName):
